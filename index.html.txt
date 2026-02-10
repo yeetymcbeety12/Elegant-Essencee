@@ -1,0 +1,71 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shine Jewellery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <img src="banner.jpg" alt="Shine Jewellery Banner" class="banner">
+  <h1>Shine Jewellery</h1>
+  <p>Elegant Artificial & Silver Jewellery</p>
+</header>
+
+<!-- Products -->
+<section class="products">
+  <div class="card">
+    <img src="ring.jpg" alt="Silver Ring">
+    <h3>Silver Ring</h3>
+    <p>₹1,499</p>
+    <a href="https://wa.me/91XXXXXXXXXX" target="_blank">Order Now</a>
+  </div>
+
+  <div class="card">
+    <img src="earring.jpg" alt="Artificial Earrings">
+    <h3>Artificial Earrings</h3>
+    <p>₹599</p>
+    <a href="https://wa.me/91XXXXXXXXXX" target="_blank">Order Now</a>
+  </div>
+
+  <div class="card">
+    <img src="necklace.jpg" alt="Silver Necklace">
+    <h3>Silver Necklace</h3>
+    <p>₹2,499</p>
+    <a href="https://wa.me/91XXXXXXXXXX" target="_blank">Order Now</a>
+  </div>
+
+  <div class="card">
+    <img src="bangle.jpg" alt="Artificial Bangle">
+    <h3>Artificial Bangle</h3>
+    <p>₹799</p>
+    <a href="https://wa.me/91XXXXXXXXXX" target="_blank">Order Now</a>
+  </div>
+
+  <div class="card">
+    <img src="ring2.jpg" alt="Gold Plated Ring">
+    <h3>Gold Plated Ring</h3>
+    <p>₹1,199</p>
+    <a href="https://wa.me/91XXXXXXXXXX" target="_blank">Order Now</a>
+  </div>
+
+  <div class="card">
+    <img src="earring2.jpg" alt="Silver Earrings">
+    <h3>Silver Earrings</h3>
+    <p>₹999</p>
+    <a href="https://wa.me/91XXXXXXXXXX" target="_blank">Order Now</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>Contact: +91XXXXXXXXXX | shinejewellery@gmail.com</p>
+  <p>Follow us on Instagram/Facebook</p>
+  <p>© 2026 Shine Jewellery</p>
+</footer>
+
+</body>
+</html>
